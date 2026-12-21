@@ -39,7 +39,7 @@ XxEasyMesh/
 | --- | --- | --- |
 | `xxeasymesh` | `qwe-qaq/Actions-PonWrt-AN758X` → `packages/xxeasymesh` | 2.0.3，上游只发 aarch64 预编译包，无源码；本包只做校验 + 安装 |
 | `luci-app-xxeasymesh` | 同上仓库 → `packages/luci-app-xxeasymesh` | 纯 LuCI 界面，服务 → XxEasyMesh |
-| `files/` 兼容层 | 本项目真机调试产出 | 修复闭源 mtwifi 下 WiFi 不上报、模板 SSID 不生效 |
+| `files/` 兼容层 | 本项目真机调试产出 | 修复br320闭源 mtwifi 下 WiFi 不上报、模板 SSID 不生效 |
 
 脚本文件已统一转成 LF；`xxeasymeshd` 二进制保持原样（sha256 校验通过），**不要对它做换行转换**。
 
