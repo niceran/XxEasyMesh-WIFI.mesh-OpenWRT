@@ -1,6 +1,6 @@
-# XxEasyMesh 源码套件（BT-R320 / MediaTek 闭源驱动适配版）
+# XxEasyMesh 源码套件 兼容MediaTek 闭源驱动
 
-这是一个**自包含**的 XxEasyMesh 插件源码文件夹，把 BT-R320 固件里用到的
+这是一个**自包含**的 XxEasyMesh 插件源码文件夹
 XxEasyMesh 相关源码集中在一起，方便以后**重新编译固件时直接添加**，或**打包成独立插件**给其他同类设备使用。
 
 所有内容都来自真机验证通过的版本，不依赖临时下载。
@@ -104,5 +104,4 @@ ssh root@设备 '/etc/init.d/xxeasymesh-compat enable; /etc/init.d/xxeasymesh-co
 - 固件仓库：`F:/WorkBuddy/2026-12-19-02-31-15/Actions-BT-R320-Immortalwrt`
 - 兼容层补丁：`output/bt-r320-xxeasymesh-compat.patch`
 - 编译说明：`output/编译说明.md`
-- 资料库补丁：https://www.workbuddy.cn/space/d/FMZrSX4nRX9bRW50enuzwe
-- **本套件 zip**：https://www.workbuddy.cn/space/d/FMFv87Yc0EzjbKY9XCCEcQ
+
