@@ -99,9 +99,3 @@ ssh root@设备 '/etc/init.d/xxeasymesh-compat enable; /etc/init.d/xxeasymesh-co
 - 守护进程默认监听 `0.0.0.0:7890`，建议只在可信 LAN 内使用。
 - 本套件用于**编译/打包**，不含刷机救砖材料。刷机前仍需备份原厂固件、eMMC 分区表、factory/EEPROM、MAC 与 U-Boot 环境变量，并遵守目标设备的 U-Boot 布局要求。
 
-## 七、相关文件（本工作区）
-
-- 固件仓库：`F:/WorkBuddy/2026-12-19-02-31-15/Actions-BT-R320-Immortalwrt`
-- 兼容层补丁：`output/bt-r320-xxeasymesh-compat.patch`
-- 编译说明：`output/编译说明.md`
-
