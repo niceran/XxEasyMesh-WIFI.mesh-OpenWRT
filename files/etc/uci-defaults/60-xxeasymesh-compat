@@ -1,0 +1,12 @@
+#!/bin/sh
+# Enable the XxEasyMesh compatibility helpers baked into the firmware.
+# files/ overlay init scripts are not auto-enabled, so do it on first boot.
+# Runs at 60 (before xxeasymesh's own defaults) so the ucode hostapd objects
+# and the template sync daemon are up when the agent starts (S90 < S95).
+
+if [ -x /etc/init.d/xxeasymesh-compat ]; then
+	/etc/init.d/xxeasymesh-compat enable >/dev/null 2>&1
+fi
+
+# This script is one-shot; uci-defaults framework removes it after success.
+exit 0
